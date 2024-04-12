@@ -1,1 +1,2 @@
-Welcome to the pr-agent wiki!
+[pr_reviewer] # /review #
+require_score_review=true
